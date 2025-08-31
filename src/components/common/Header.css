@@ -1,0 +1,15 @@
+.header {
+  background-color: var(--primary-color);
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--white);
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}

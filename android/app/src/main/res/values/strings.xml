@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">front_end_biblioteca</string>
+    <string name="title_activity_main">front_end_biblioteca</string>
+    <string name="package_name">com.biblioteca.app</string>
+    <string name="custom_url_scheme">com.biblioteca.app</string>
+</resources>
